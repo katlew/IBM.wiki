@@ -39,7 +39,18 @@
  * Run containers
 
 ### Application Placement with Diego
-* ``` cf scale``` -> Cloud COntroller
+* ``` cf scale``` -> Cloud Controller
 * 1 unit
  * cell
   * garden, garden, garden
+
+* placement is moved to the backend
+* the Rep publishes the actual state
+* the Converger compares the desired state w/ the actual state
+ * actual
+ * desires
+* when instances are missing, the Converger asks the Auctioneer to start instances
+* When too many are running, the Converger tells the Rep stop excess instances
+* Auctioneer - figure out where stuff goes
+* BBS - backed up, can store all data there
+*

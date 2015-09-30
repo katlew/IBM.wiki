@@ -103,8 +103,9 @@
 * Broker - here's my catalog
 
 * go-swagger github
-
-```cf-swagger```
+```
+cf-swagger
+```
 
 
 1. describe all CF APIs (eventually)

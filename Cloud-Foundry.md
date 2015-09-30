@@ -82,3 +82,7 @@
 
 ### Overview
 * [Cloud Foundry Overview](http://docs.cloudfoundry.org/concepts/overview.html)
+
+***
+[1](http://stackoverflow.com/questions/23393863/linux-open-multiple-terminals-from-one-sh-file)
+[2](http://askubuntu.com/questions/315408/open-terminal-with-multiple-tabs-and-execute-application)

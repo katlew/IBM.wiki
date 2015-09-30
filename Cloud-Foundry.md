@@ -61,3 +61,8 @@
  * Encrypted communication
  * Certificate based mutual authentication
 * SSH Access to application containers
+ * get into container, run things, change things
+ * SSH access for terminals
+ * local port forwarding, SCP files in and out
+ * have access to get files out
+ * run something like tomcat you can have admin server running on tomcat

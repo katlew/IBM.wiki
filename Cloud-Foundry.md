@@ -83,6 +83,19 @@
 ### Overview
 * [Cloud Foundry Overview](http://docs.cloudfoundry.org/concepts/overview.html)
 
+#### cf-swagger
+* Give CF API's their swagger back!
+* swagger
+ * OOS API description language & tools
+ * describe REST APIs (in JSON/YAML)
+ * Use OSS tooling to generate
+  * API docs
+  * code artifacts, e.g. client & server stubs
+ * flexible, customizable, & OSS
+  * growing # o companies using
+
+# Interactive editor
+* 
 ***
 [1](http://stackoverflow.com/questions/23393863/linux-open-multiple-terminals-from-one-sh-file)
 [2](http://askubuntu.com/questions/315408/open-terminal-with-multiple-tabs-and-execute-application)

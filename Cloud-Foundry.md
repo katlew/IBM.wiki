@@ -66,3 +66,17 @@
  * local port forwarding, SCP files in and out
  * have access to get files out
  * run something like tomcat you can have admin server running on tomcat
+
+![Asynchronous](http://docs.cloudfoundry.org/services/asynchronous-operations.html)
+
+### Diego features
+* Coming in v6.13.0
+* Some of the new commands
+ * `ssh` - SSH to an application container instance
+ * `get-ssh-code` - Get a one time password for ssh clients
+ * `enable-ssh`
+
+### CLI Plugins
+* Find the plugins (where?)
+ * http://plugins.cloudfoundry.org
+ 

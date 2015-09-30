@@ -35,3 +35,11 @@
  * transform tasks into things that are actionable 
 1. Garden
  * Manage containers
+1. Linux Backend
+ * Run containers
+
+### Application Placement with Diego
+* ``` cf scale``` -> Cloud COntroller
+* 1 unit
+ * cell
+  * garden, garden, garden

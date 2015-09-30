@@ -53,4 +53,11 @@
 * When too many are running, the Converger tells the Rep stop excess instances
 * Auctioneer - figure out where stuff goes
 * BBS - backed up, can store all data there
-*
+
+
+### New Features
+* encryption of data at rest
+* Transportation Level Security
+ * Encrypted communication
+ * Certificate based mutual authentication
+* SSH Access to application containers

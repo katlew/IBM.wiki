@@ -78,7 +78,7 @@
 
 ### CLI Plugins
 * Find the plugins (where?)
- * ![Plugins](http://plugins.cloudfoundry.org)
+ * [Plugins](http://plugins.cloudfoundry.org)
 
 ### Overview
-* ![Cloud Foundry Overview](http://docs.cloudfoundry.org/concepts/overview.html)
+* [Cloud Foundry Overview](http://docs.cloudfoundry.org/concepts/overview.html)

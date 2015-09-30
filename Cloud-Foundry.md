@@ -11,3 +11,27 @@
   * Staing Apps
  * Warden
   * Containerization
+* DEA
+ * stages & runs application instances
+ * Cloud Controller
+* Executer Pool
+ * run tasks (bounded execution in a container, birth & death), run at most once
+ * launch long running processes (semantic, once they're started we're going to continue to monitor them and keep them up)
+  * always have more than 1 instance running, lose one bring one up
+
+# Cloud Foundry Tomorrow
+* Cloud Controller - Stage App -> Stager - Run Task -> Executer Pool
+* Cloud Controller - Run App -> App Manager -> Launch LRP
+
+### Executer Pool
+* Cell
+#### Processes
+1. Represent
+ * tasks
+ * rep presence of a cell to the container scheduler
+ * advertise resources that are available to run applications
+1. Executer
+ * recipes
+ * transform tasks into things that are actionable 
+1. Garden
+ * Manage containers

@@ -95,7 +95,25 @@
   * growing # o companies using
 
 # Interactive editor
-* 
+* Service broker - how you add components into cloud foundry
+* when you create a broker you must implement an API
+ * catalog: adding to market place of cloud foundry
+ * here's my catalog of services I can offer
+* Bluemix asks for your catalog
+* Broker - here's my catalog
+
+* go-swagger github
+
+```cf-swagger```
+1. describe all CF APIs (eventually)
+ * CF services: broker APIs
+ * CF Cloud Controller: v3
+ * UAA APIs
+1. generate API docs
+1. generate API client & servers (stubs)
+1. generate test suites for API servers
+1. generate Test Compatibility Kits
+
 ***
 [1](http://stackoverflow.com/questions/23393863/linux-open-multiple-terminals-from-one-sh-file)
 [2](http://askubuntu.com/questions/315408/open-terminal-with-multiple-tabs-and-execute-application)

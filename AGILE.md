@@ -149,3 +149,43 @@
 * pull work to match WIP limit
 * small, stable, cross-functional
 * teams are loosely coupled and tightly aligned
+ * a lot of bigger programs
+ * loosely coupled - leaders are getting them what they need, the resources
+ * clarity of outcome is clear for multiple teams (tightly aligned)
+ * keep teams interlocked
+
+#### Agile for Leaders
+* organizing a group of people to achieve a common goal
+ * 1st - identify the goal
+ * usually just give the team another project 
+
+* inspire purpose
+ * looking at strategy
+ * tightly planning 1 iteration, loosely looking at one iteration down
+ * your customers learned more
+ * clarity of purpose & clarity of outcome is all the way down to the lowest level
+
+### Use agile practices to cascade strategy
+#### Group Level
+* vision / mission
+* objectives / goals
+* strategy
+* plan
+
+#### Business Unit Level
+* Vision
+* objective / goals
+* strategy
+* plan
+
+#### Support functions HR/Fin/IT/Legal/etc
+* Vision / Mission
+* Objectives / Goals
+* Strategy 
+* Plan
+
+#### Operational Team Level
+* Vision / Mission
+* Objectives / Goals
+* Strategy
+* Plan

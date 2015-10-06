@@ -77,3 +77,10 @@
 * Testing
 * Deployment
 * Maintenance
+
+### Triple Constraints - Agile vs. Waterfall
+![](http://tom-sylvester.com/wp-content/uploads/2013/06/agile_waterfall_triple_constraint.png)
+
+### Agile & Documentation
+* We don't use documentation to achieve shared understanding
+* We discuss, and then document shared understanding

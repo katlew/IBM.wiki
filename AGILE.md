@@ -189,3 +189,60 @@
 * Objectives / Goals
 * Strategy
 * Plan
+
+### Quiz
+* in order to do more you have to throttle the fun
+* Doing the right work + doing the work right
+* total cycle time can be improved if you reduce the work in progress
+
+#### Strategy Pattern
+> Use to craft & execute organizational strategy
+* mobilize
+* understand
+* explore / strategize
+* build / test / implement
+* manage / evolve
+
+A. Where are we now?
+* business model canvas
+ * key partners
+ * key activities
+ * key resources
+ * value propositions
+ 
+* market factors
+* root cause analysis
+* SWOT
+
+#### Program Pattern
+* use to launch and execute programs & objects
+* get from an idea to execute
+
+##### Idea
+* strategic initiative - problem
+* new requirement - opportunity
+* enhancement
+
+##### Discover
+* understand strategies
+
+##### Deliver
+* 
+
+##### Discovery Practice
+* Agile lifecycle of delivery
+
+* iteration planning
+* daily standups
+* work
+* showcase
+* retrospective
+
+### 7 Rules of Successful Teams
+1. Don't
+1. Don't treat remotes as if they were locals
+1. Don't treat locals as if they were remote
+1. Latitude hurts, longitude kills
+1. Don't always be remote
+1. Invest in the appropriate tools & environments
+1. Establish standards & agreements

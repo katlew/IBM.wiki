@@ -67,3 +67,13 @@
 * Work assignment & distribution
 * Retrospectives
 * Stand-ups
+
+* Think 40
+
+### History of Agile
+* Analysis
+* Design
+* Implementation
+* Testing
+* Deployment
+* Maintenance

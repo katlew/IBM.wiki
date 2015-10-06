@@ -246,3 +246,21 @@ A. Where are we now?
 1. Don't always be remote
 1. Invest in the appropriate tools & environments
 1. Establish standards & agreements
+
+### Agile Pitfalls
+* wrong physical environment
+ * lack of proper tools
+ * funnel not managed
+
+### Leaders 
+ * wrong leadership - command & control instead of servant leadership
+ * lack of a clear shared purpose & strategy
+ * lack of trust
+ * lack of training or inaccurate material
+ * no access to coaching
+
+* Should use agile in a high risk project? You want to realize risk as quickly as possible in those 2 iterations
+* react to them fast
+
+
+

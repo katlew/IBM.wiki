@@ -115,3 +115,10 @@
 
 ### Resource constraints - Law of the Minimum theory
 * growth is controlled not by the total of resources available, but the scarcest resource
+
+* agile will help expose those gaps very quickly and it's a leadership role to help fill those gaps
+* team exposes those gaps, need to worry about executing & doing the work
+* leader needs to solve those gaps
+
+### Theory of Constraints
+* every org has at any given point in time at least one constraint which limits the system's performance relative to its goal

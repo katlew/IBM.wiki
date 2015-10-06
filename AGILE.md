@@ -20,8 +20,7 @@
 ### Social Contract
 #### Behaviors we want to practice
 * Character & Competence Expectation
-* team owns social contract
-
+ * team owns social contract
 * Meetings
 * Unacceptable
 * Fun

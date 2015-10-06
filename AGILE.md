@@ -104,3 +104,11 @@
  4. courage
 * 1st principle is to begin w/ clarity of the outcome and let it guide every step along the way
 * listen, iterate, learn & course correct are basics of principle
+
+
+### Challenges of today
+* too much work
+* pressure to delivery
+* disengaged teams
+* missed targets
+* sub-optimal results

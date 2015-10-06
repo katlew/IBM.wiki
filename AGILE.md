@@ -112,3 +112,6 @@
 * disengaged teams
 * missed targets
 * sub-optimal results
+
+### Resource constraints - Law of the Minimum theory
+* growth is controlled not by the total of resources available, but the scarcest resource

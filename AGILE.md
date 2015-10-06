@@ -124,3 +124,13 @@
 * every org has at any given point in time at least one constraint which limits the system's performance relative to its goal
 
 ![](http://image.slidesharecdn.com/aa2010-agileteamgames-100917054731-phpapp01/95/agile-team-games-14-728.jpg?cb=1284702704)
+
+* Leaders bring in water (resources, people, money)
+* Leaders remove boulders (don't overburden)
+* allowing work to be pulled by the teams
+* pulling work is much more efficient than to be pushing work
+
+* Slow down to do more!
+ * backlog
+ * in progress
+ * done

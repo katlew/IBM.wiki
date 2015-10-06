@@ -88,3 +88,19 @@
 ### Do not underestimate the complexity of communication
 * Total # of potential communication channels is n(n-1)/2
 * Example : 8(8-1)/2 = 28 Communication Channels
+
+### 3 patterns that cover all work
+* program execution
+* strategy & governance
+* operations execution
+ * practices are all different
+
+#### Each pattern follows 5 phases
+* Agile is a way of working based on a set of values & principles
+* 3 key agile values
+ 1. trust
+ 2. respect
+ 3. openness
+ 4. courage
+* 1st principle is to begin w/ clarity of the outcome and let it guide every step along the way
+* listen, iterate, learn & course correct are basics of principle

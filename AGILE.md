@@ -84,3 +84,7 @@
 ### Agile & Documentation
 * We don't use documentation to achieve shared understanding
 * We discuss, and then document shared understanding
+
+### Do not underestimate the complexity of communication
+* Total # of potential communication channels is n(n-1)/2
+* Example : 8(8-1)/2 = 28 Communication Channels

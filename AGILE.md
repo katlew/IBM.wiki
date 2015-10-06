@@ -16,3 +16,16 @@
 * begin w/ clarity about outcomes
 * listen, iterate, learn & course correct
 * self directed teams unleash innovation
+
+### Social Contract
+#### Behaviors we want to practice
+* Character & Competence Expectation
+* team owns social contract
+
+* Meetings
+* Unacceptable
+* Fun
+* Planning
+* Learning
+* Interpersonal
+* Work

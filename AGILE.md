@@ -122,3 +122,5 @@
 
 ### Theory of Constraints
 * every org has at any given point in time at least one constraint which limits the system's performance relative to its goal
+
+![](http://image.slidesharecdn.com/aa2010-agileteamgames-100917054731-phpapp01/95/agile-team-games-14-728.jpg?cb=1284702704)

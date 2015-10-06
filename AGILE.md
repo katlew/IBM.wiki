@@ -63,6 +63,7 @@
 * Role Rotations
 * Strategy pattern
 
+
 2. Collaboration Practices
 
 * Work assignment & distribution

@@ -28,3 +28,40 @@
 * Learning
 * Interpersonal
 * Work
+
+> Agile won't fill skill gaps
+
+### Walls - Visualize the work
+1. Cost
+1. Time
+1. Scope
+1. People
+1. Risks & Issues
+1. Quality
+1. Customer Satisfaction
+1. Dependencies
+
+### Portfolio Wall - Visualize the Work
+* Awaiting discovery approval
+* Awaiting discovery resources
+* In discovery
+* Awaiting delivery approval
+* Awaiting delivery resources
+* In delivery
+* In final deployment
+* Done
+
+#### A buffet of Practices - Agile, Lean & Design Thinking
+##### The practices are like a buffet - laid out to allow people to pick what suits their scenario
+1. Leadership Practices
+* Visual walls
+* Backlog prioritization (business value)
+* Team structuring & management
+* Managing the funnel
+* Role Rotations
+* Strategy pattern
+
+2. Collaboration Practices
+* Work assignment & distribution
+* Retrospectives
+* Stand-ups

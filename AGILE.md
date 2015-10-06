@@ -52,10 +52,9 @@
 * Done
 
 #### A buffet of Practices - Agile, Lean & Design Thinking
-##### The practices are like a buffet - laid out to allow people to pick what suits their scenario
+> The practices are like a buffet - laid out to allow people to pick what suits their scenario
 
-1. Leadership Practices
-
+##### Leadership Practices
 * Visual walls
 * Backlog prioritization (business value)
 * Team structuring & management
@@ -64,8 +63,7 @@
 * Strategy pattern
 
 
-2. Collaboration Practices
-
+##### Collaboration Practices
 * Work assignment & distribution
 * Retrospectives
 * Stand-ups

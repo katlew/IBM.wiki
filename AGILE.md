@@ -134,3 +134,18 @@
  * backlog
  * in progress
  * done
+
+### Myth of Multitasking
+* AKA switchtasking
+* multitasking is worse than a lie
+
+### Doing the right work + Doing the Work Right = Client Value
+* Leaders must prioritize the work
+
+#### Key Characteristics
+* Matching governance model
+* small batch size
+* single prioritized funnel of work
+* pull work to match WIP limit
+* small, stable, cross-functional
+* teams are loosely coupled and tightly aligned

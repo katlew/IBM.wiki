@@ -1,2 +1,2 @@
-[[Cloud Foundry]]
-[[AGILE]]
+1. [[Cloud Foundry]]
+1. [[AGILE]]
